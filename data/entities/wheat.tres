@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://co6aiwluoi0uu"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_lg7tg"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_0qkwd"]
+[ext_resource type="Texture2D" uid="uid://xwex2c1vjtda" path="res://game/assets/icons/wheat.svg" id="3_dkrsn"]
+
+[resource]
+script = ExtResource("2_0qkwd")
+id = &"wheat"
+display_name = "밀"
+values = Dictionary[String, Variant]({
+"description": "빵의 재료.",
+"icon": ExtResource("3_dkrsn"),
+"max_stack": 30,
+"price": 12
+})

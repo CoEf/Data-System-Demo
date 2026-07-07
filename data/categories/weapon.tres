@@ -1,0 +1,91 @@
+[gd_resource type="Resource" script_class="DataCategory" format=3 uid="uid://cx57oni8j4j48"]
+
+[ext_resource type="Script" uid="uid://dvagrxk038v3q" path="res://addons/data_system/resources/data_property_def.gd" id="1_8ubmq"]
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="2_2wm0p"]
+
+[sub_resource type="Resource" id="Resource_8ubmq"]
+script = ExtResource("1_8ubmq")
+property_name = "damage"
+enum_options = PackedStringArray()
+default_value = 5.0
+
+[sub_resource type="Resource" id="Resource_2wm0p"]
+script = ExtResource("1_8ubmq")
+property_name = "cooldown"
+enum_options = PackedStringArray()
+default_value = 0.5
+
+[sub_resource type="Resource" id="Resource_1c62n"]
+script = ExtResource("1_8ubmq")
+property_name = "projectile_speed"
+enum_options = PackedStringArray()
+default_value = 900.0
+
+[sub_resource type="Resource" id="Resource_hcx2b"]
+script = ExtResource("1_8ubmq")
+property_name = "weapon_type"
+type = 8
+enum_options = PackedStringArray("sword", "spear", "hammer", "gun", "homing", "grenade", "laser", "wave")
+default_value = "sword"
+
+[sub_resource type="Resource" id="Resource_wp3rj"]
+script = ExtResource("1_8ubmq")
+property_name = "range"
+enum_options = PackedStringArray()
+default_value = 500.0
+
+[sub_resource type="Resource" id="Resource_xyx58"]
+script = ExtResource("1_8ubmq")
+property_name = "aoe_radius"
+enum_options = PackedStringArray()
+default_value = 90.0
+
+[sub_resource type="Resource" id="Resource_nv10h"]
+script = ExtResource("1_8ubmq")
+property_name = "knockback"
+enum_options = PackedStringArray()
+default_value = 0.0
+
+[sub_resource type="Resource" id="Resource_de37u"]
+script = ExtResource("1_8ubmq")
+property_name = "homing_turn_rate"
+enum_options = PackedStringArray()
+default_value = 4.0
+
+[sub_resource type="Resource" id="Resource_41pj1"]
+script = ExtResource("1_8ubmq")
+property_name = "wave_amplitude"
+enum_options = PackedStringArray()
+default_value = 36.0
+
+[sub_resource type="Resource" id="Resource_70qlu"]
+script = ExtResource("1_8ubmq")
+property_name = "wave_frequency"
+enum_options = PackedStringArray()
+default_value = 4.0
+
+[sub_resource type="Resource" id="Resource_eb318"]
+script = ExtResource("1_8ubmq")
+property_name = "effect_type"
+type = 8
+enum_options = PackedStringArray("none", "burn", "freeze")
+default_value = "none"
+
+[sub_resource type="Resource" id="Resource_3xs8t"]
+script = ExtResource("1_8ubmq")
+property_name = "effect_duration"
+enum_options = PackedStringArray()
+default_value = 3.0
+
+[sub_resource type="Resource" id="Resource_jahu8"]
+script = ExtResource("1_8ubmq")
+property_name = "effect_power"
+enum_options = PackedStringArray()
+default_value = 4.0
+
+[resource]
+script = ExtResource("2_2wm0p")
+category_name = "weapon"
+description = "무기. weapon_type 에 따라 휘두르기/발사."
+color = Color(0.95, 0.5, 0.35, 1)
+properties = Array[ExtResource("1_8ubmq")]([SubResource("Resource_8ubmq"), SubResource("Resource_2wm0p"), SubResource("Resource_1c62n"), SubResource("Resource_hcx2b"), SubResource("Resource_wp3rj"), SubResource("Resource_xyx58"), SubResource("Resource_nv10h"), SubResource("Resource_de37u"), SubResource("Resource_41pj1"), SubResource("Resource_70qlu"), SubResource("Resource_eb318"), SubResource("Resource_3xs8t"), SubResource("Resource_jahu8")])

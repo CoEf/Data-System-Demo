@@ -1,0 +1,203 @@
+[gd_scene format=3 uid="uid://3kygty5861r2"]
+
+[ext_resource type="Script" uid="uid://c7fiknw13701n" path="res://game/main.gd" id="1_main"]
+[ext_resource type="PackedScene" uid="uid://cpweydfqf8soo" path="res://game/world/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://game/world/training_dummy.tscn" id="3_dummy"]
+[ext_resource type="PackedScene" path="res://game/world/npc.tscn" id="4_npc"]
+[ext_resource type="PackedScene" path="res://game/world/world_item.tscn" id="5_worlditem"]
+[ext_resource type="PackedScene" path="res://game/ui/game_ui.tscn" id="6_gameui"]
+[ext_resource type="PackedScene" path="res://game/world/enemy_spawner.tscn" id="8_spawner"]
+[ext_resource type="PackedScene" path="res://game/world/build_controller.tscn" id="9_buildctl"]
+[ext_resource type="PackedScene" path="res://game/world/boss_trigger.tscn" id="10_bosstrigger"]
+[ext_resource type="PackedScene" path="res://game/world/dungeon_portal.tscn" id="11_portal"]
+[ext_resource type="PackedScene" path="res://game/world/harvest_node.tscn" id="12_harvest"]
+[ext_resource type="PackedScene" path="res://game/world/spike_trap.tscn" id="13_spike"]
+[ext_resource type="PackedScene" path="res://game/world/sticky_zone.tscn" id="14_sticky"]
+[ext_resource type="PackedScene" path="res://game/world/trapped_chest.tscn" id="15_trapchest"]
+[ext_resource type="PackedScene" path="res://game/world/pushable_block.tscn" id="16_block"]
+[ext_resource type="PackedScene" path="res://game/world/pressure_plate.tscn" id="17_plate"]
+[ext_resource type="PackedScene" path="res://game/world/puzzle_door.tscn" id="18_door"]
+[ext_resource type="PackedScene" path="res://game/world/stone_fence.tscn" id="19_fence"]
+
+[node name="Main" type="Node2D" unique_id=1324524157]
+script = ExtResource("1_main")
+
+[node name="Ground" type="Polygon2D" parent="." unique_id=343504540]
+color = Color(0.16, 0.2, 0.16, 1)
+polygon = PackedVector2Array(-2000, -2000, 2000, -2000, 2000, 2000, -2000, 2000)
+
+[node name="Player" parent="." unique_id=1812328534 instance=ExtResource("2_player")]
+position = Vector2(400, 300)
+
+[node name="Dummy1" parent="." unique_id=1952024525 instance=ExtResource("3_dummy")]
+position = Vector2(760, 200)
+
+[node name="Dummy2" parent="." unique_id=551453184 instance=ExtResource("3_dummy")]
+position = Vector2(820, 400)
+
+[node name="Merchant" parent="." unique_id=1444635621 instance=ExtResource("4_npc")]
+position = Vector2(160, 180)
+npc_id = &"shop_keeper"
+
+[node name="Elder" parent="." unique_id=298748263 instance=ExtResource("4_npc")]
+position = Vector2(280, 480)
+npc_id = &"elder"
+
+[node name="SlimeSpawner" parent="." unique_id=1143191015 instance=ExtResource("8_spawner")]
+position = Vector2(1050, 200)
+
+[node name="GoblinSpawner" parent="." unique_id=1483489830 instance=ExtResource("8_spawner")]
+position = Vector2(1100, 520)
+entity_id = &"goblin"
+max_alive = 2
+spawn_interval = 8.0
+
+[node name="ArcherSpawner" parent="." unique_id=104948874 instance=ExtResource("8_spawner")]
+position = Vector2(900, 680)
+entity_id = &"archer_goblin"
+max_alive = 2
+spawn_interval = 9.0
+
+[node name="BoarSpawner" parent="." unique_id=1323399918 instance=ExtResource("8_spawner")]
+position = Vector2(1350, -120)
+entity_id = &"boar"
+max_alive = 2
+spawn_interval = 9.0
+
+[node name="BomberSpawner" parent="." unique_id=1717925587 instance=ExtResource("8_spawner")]
+position = Vector2(1180, 140)
+entity_id = &"bomber_slime"
+max_alive = 1
+spawn_interval = 12.0
+
+[node name="GiantSlimeSpawner" parent="." unique_id=1530773917 instance=ExtResource("8_spawner")]
+position = Vector2(880, -320)
+entity_id = &"giant_slime"
+max_alive = 1
+spawn_interval = 14.0
+
+[node name="GolemSpawner" parent="." unique_id=1258877919 instance=ExtResource("8_spawner")]
+position = Vector2(1900, 120)
+entity_id = &"stone_golem"
+max_alive = 1
+spawn_interval = 16.0
+
+[node name="SlimeKingTrigger" parent="." unique_id=748060756 instance=ExtResource("10_bosstrigger")]
+position = Vector2(1550, 300)
+linked_quest = &"quest_slime_king"
+
+[node name="SlimeDenPortal" parent="." unique_id=1686353466 instance=ExtResource("11_portal")]
+position = Vector2(520, -260)
+dungeon_id = &"slime_den"
+
+[node name="GoblinCampPortal" parent="." unique_id=1543484907 instance=ExtResource("11_portal")]
+position = Vector2(1680, 620)
+dungeon_id = &"goblin_camp"
+
+[node name="Harvestables" type="Node2D" parent="." unique_id=1896774537]
+
+[node name="Grass1" parent="Harvestables" unique_id=2015104540 instance=ExtResource("12_harvest")]
+position = Vector2(300, 700)
+
+[node name="Grass2" parent="Harvestables" unique_id=331629846 instance=ExtResource("12_harvest")]
+position = Vector2(360, 745)
+
+[node name="Grass3" parent="Harvestables" unique_id=216842304 instance=ExtResource("12_harvest")]
+position = Vector2(255, 760)
+
+[node name="Oak1" parent="Harvestables" unique_id=157567129 instance=ExtResource("12_harvest")]
+position = Vector2(150, -420)
+node_id = &"oak_tree"
+
+[node name="Oak2" parent="Harvestables" unique_id=1251088624 instance=ExtResource("12_harvest")]
+position = Vector2(240, -470)
+node_id = &"oak_tree"
+
+[node name="Ironwood" parent="Harvestables" unique_id=432269426 instance=ExtResource("12_harvest")]
+position = Vector2(60, -500)
+node_id = &"ironwood_tree"
+
+[node name="Rock1" parent="Harvestables" unique_id=620166202 instance=ExtResource("12_harvest")]
+position = Vector2(1850, 260)
+node_id = &"rock"
+
+[node name="Rock2" parent="Harvestables" unique_id=73588843 instance=ExtResource("12_harvest")]
+position = Vector2(1930, 330)
+node_id = &"rock"
+
+[node name="Granite" parent="Harvestables" unique_id=52774454 instance=ExtResource("12_harvest")]
+position = Vector2(2010, 230)
+node_id = &"granite"
+
+[node name="Crate1" parent="Harvestables" unique_id=768996066 instance=ExtResource("12_harvest")]
+position = Vector2(620, 180)
+node_id = &"crate"
+
+[node name="Crate2" parent="Harvestables" unique_id=1592162673 instance=ExtResource("12_harvest")]
+position = Vector2(665, 215)
+node_id = &"crate"
+
+[node name="SpikeTrap1" parent="." unique_id=2128199505 instance=ExtResource("13_spike")]
+position = Vector2(1380, 300)
+
+[node name="SpikeTrap2" parent="." unique_id=1130697605 instance=ExtResource("13_spike")]
+position = Vector2(1460, 345)
+
+[node name="StickyZone1" parent="." unique_id=1175871228 instance=ExtResource("14_sticky")]
+position = Vector2(1300, 280)
+
+[node name="TrappedChest" parent="." unique_id=948166882 instance=ExtResource("15_trapchest")]
+position = Vector2(1500, 120)
+
+[node name="FenceTop" parent="." unique_id=225302447 instance=ExtResource("19_fence")]
+position = Vector2(-400, 600)
+
+[node name="FenceBottom" parent="." unique_id=391807788 instance=ExtResource("19_fence")]
+position = Vector2(-400, 700)
+
+[node name="FenceLeft" parent="." unique_id=743094943 instance=ExtResource("19_fence")]
+position = Vector2(-456, 650)
+rotation = 1.5708
+
+[node name="PuzzleDoor" parent="." unique_id=378817419 instance=ExtResource("18_door")]
+position = Vector2(-344, 650)
+
+[node name="PressurePlate" parent="." unique_id=759223320 instance=ExtResource("17_plate")]
+position = Vector2(-240, 650)
+door_path = NodePath("../PuzzleDoor")
+
+[node name="PushableBlock" parent="." unique_id=810295577 instance=ExtResource("16_block")]
+position = Vector2(-160, 600)
+
+[node name="Buildings" type="Node2D" parent="." unique_id=587713225]
+
+[node name="BuildController" parent="." unique_id=1450458056 instance=ExtResource("9_buildctl")]
+
+[node name="WorldItems" type="Node2D" parent="." unique_id=991164558]
+
+[node name="SwordDrop" parent="WorldItems" unique_id=1068497862 instance=ExtResource("5_worlditem")]
+position = Vector2(500, 380)
+entity_id = &"iron_sword"
+
+[node name="PotionDrop" parent="WorldItems" unique_id=985286847 instance=ExtResource("5_worlditem")]
+position = Vector2(560, 300)
+entity_id = &"health_potion"
+count = 3
+
+[node name="PistolDrop" parent="WorldItems" unique_id=1197151950 instance=ExtResource("5_worlditem")]
+position = Vector2(440, 440)
+entity_id = &"pistol"
+
+[node name="TreasureRifle" parent="WorldItems" unique_id=128915185 instance=ExtResource("5_worlditem")]
+position = Vector2(-400, 635)
+entity_id = &"rifle"
+
+[node name="TreasurePotions" parent="WorldItems" unique_id=147921263 instance=ExtResource("5_worlditem")]
+position = Vector2(-412, 670)
+entity_id = &"mega_potion"
+count = 2
+
+[node name="GameUI" parent="." unique_id=2114650833 instance=ExtResource("6_gameui")]
+
+[node name="HarvestNode" parent="." unique_id=422403538 instance=ExtResource("12_harvest")]
+position = Vector2(-13, 388)

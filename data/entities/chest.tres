@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://b4mt5ak3517ef"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_k15yd"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_6s387"]
+[ext_resource type="Texture2D" uid="uid://ocjpd8joe4wa" path="res://game/assets/icons/chest.svg" id="3_eweqv"]
+
+[resource]
+script = ExtResource("2_6s387")
+id = &"chest"
+display_name = "보관함"
+values = Dictionary[String, Variant]({
+"build_cost": "wood:4",
+"color": Color(0.55, 0.38, 0.22, 1),
+"icon": ExtResource("3_eweqv"),
+"max_health": 80.0,
+"piece_type": "chest"
+})

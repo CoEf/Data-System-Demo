@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://bqoq0krawydm6"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_oj7dt"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_6ffmw"]
+
+[resource]
+script = ExtResource("2_6ffmw")
+id = &"quest_supply_run"
+display_name = "보급품 조달"
+values = Dictionary[String, Variant]({
+"description": "마을 창고가 비었다. 빨간 포션 3개를 모아 촌장에게 가져다주자. (납품 시 회수됨)",
+"objectives": "collect health_potion 3",
+"prerequisite": "quest_dummy_hunt",
+"reward_gold": 300,
+"reward_items": "flame_sword:1"
+})

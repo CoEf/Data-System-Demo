@@ -1,0 +1,54 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://game/ui/build_menu.gd" id="1_buildmenu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_build"]
+bg_color = Color(0.09, 0.1, 0.13, 0.94)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.55, 0.45, 0.3, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+content_margin_left = 12.0
+content_margin_top = 10.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+
+[node name="BuildMenu" type="PanelContainer"]
+visible = false
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 16.0
+offset_top = -160.0
+offset_right = 330.0
+offset_bottom = 160.0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_build")
+script = ExtResource("1_buildmenu")
+
+[node name="Layout" type="VBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Layout"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "건설"
+
+[node name="BuildRows" type="VBoxContainer" parent="Layout"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 4
+
+[node name="Hint" type="Label" parent="Layout"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(1, 1, 1, 0.5)
+autowrap_mode = 3
+text = "좌클릭: 설치 · 우클릭: 철거(재료 절반 회수) · B/ESC: 종료"

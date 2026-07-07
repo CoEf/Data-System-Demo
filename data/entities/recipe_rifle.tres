@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://b1v4tbfe4nmw8"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_rdl3t"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_2jo1t"]
+
+[resource]
+script = ExtResource("2_2jo1t")
+id = &"recipe_rifle"
+display_name = "소총"
+values = Dictionary[String, Variant]({
+"ingredients": "pistol:1, iron_ore:5, wood:2",
+"result_item": "rifle",
+"station": "workbench"
+})

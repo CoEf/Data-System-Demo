@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://wnxiijq45kim"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_np4ik"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_75ti2"]
+[ext_resource type="Texture2D" uid="uid://yk6hfxiwcmqm" path="res://game/assets/icons/iron_ore.svg" id="3_iq1xi"]
+
+[resource]
+script = ExtResource("2_75ti2")
+id = &"iron_ore"
+display_name = "철광석"
+values = Dictionary[String, Variant]({
+"description": "무기 제작에 쓰이는 광석.",
+"icon": ExtResource("3_iq1xi"),
+"max_stack": 30,
+"price": 12
+})

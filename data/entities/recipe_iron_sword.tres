@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://cs0n8s5s2trte"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_l2ks6"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_mws03"]
+
+[resource]
+script = ExtResource("2_mws03")
+id = &"recipe_iron_sword"
+display_name = "철검"
+values = Dictionary[String, Variant]({
+"ingredients": "iron_ore:3, wood:1",
+"result_item": "iron_sword",
+"station": "workbench"
+})

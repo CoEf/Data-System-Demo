@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://bsr7abr05g37m"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_ch8vm"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_ad4im"]
+
+[resource]
+script = ExtResource("2_ad4im")
+id = &"slime"
+display_name = "슬라임"
+values = Dictionary[String, Variant]({
+"aggro_range": 200.0,
+"attack_cooldown": 1.2,
+"color": Color(0.4, 0.75, 0.55, 1),
+"damage": 4.0,
+"gold_max": 6,
+"gold_min": 2,
+"loot_table": "slime_gel:1:0.8, health_potion:1:0.2",
+"max_health": 20.0,
+"move_speed": 80.0
+})

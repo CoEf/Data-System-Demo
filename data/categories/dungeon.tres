@@ -1,0 +1,68 @@
+[gd_resource type="Resource" script_class="DataCategory" format=3 uid="uid://de8ih2ej8cdnv"]
+
+[ext_resource type="Script" uid="uid://dvagrxk038v3q" path="res://addons/data_system/resources/data_property_def.gd" id="1_fu7fb"]
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="2_tv6d6"]
+
+[sub_resource type="Resource" id="Resource_fu7fb"]
+script = ExtResource("1_fu7fb")
+property_name = "description"
+type = 4
+enum_options = PackedStringArray()
+default_value = ""
+
+[sub_resource type="Resource" id="Resource_tv6d6"]
+script = ExtResource("1_fu7fb")
+property_name = "waves"
+type = 1
+enum_options = PackedStringArray()
+default_value = 3
+
+[sub_resource type="Resource" id="Resource_1d614"]
+script = ExtResource("1_fu7fb")
+property_name = "enemies"
+type = 3
+enum_options = PackedStringArray()
+default_value = "slime:3"
+
+[sub_resource type="Resource" id="Resource_55j8g"]
+script = ExtResource("1_fu7fb")
+property_name = "wave_growth"
+enum_options = PackedStringArray()
+default_value = 0.4
+
+[sub_resource type="Resource" id="Resource_y6vqg"]
+script = ExtResource("1_fu7fb")
+property_name = "boss_id"
+type = 3
+enum_options = PackedStringArray()
+default_value = ""
+
+[sub_resource type="Resource" id="Resource_ym078"]
+script = ExtResource("1_fu7fb")
+property_name = "reward_loot"
+type = 3
+enum_options = PackedStringArray()
+default_value = ""
+
+[sub_resource type="Resource" id="Resource_khptg"]
+script = ExtResource("1_fu7fb")
+property_name = "reward_gold_min"
+type = 1
+enum_options = PackedStringArray()
+default_value = 50
+
+[sub_resource type="Resource" id="Resource_nsnf7"]
+script = ExtResource("1_fu7fb")
+property_name = "reward_gold_max"
+type = 1
+enum_options = PackedStringArray()
+default_value = 100
+
+[resource]
+script = ExtResource("2_tv6d6")
+category_name = "dungeon"
+description = "웨이브 전투 던전 정의.
+enemies 형식: 적id:수, ... (웨이브마다 wave_growth 비율로 증가)
+reward_loot 형식: 아이템id:개수:확률, ..."
+color = Color(0.55, 0.35, 0.8, 1)
+properties = Array[ExtResource("1_fu7fb")]([SubResource("Resource_fu7fb"), SubResource("Resource_tv6d6"), SubResource("Resource_1d614"), SubResource("Resource_55j8g"), SubResource("Resource_y6vqg"), SubResource("Resource_ym078"), SubResource("Resource_khptg"), SubResource("Resource_nsnf7")])

@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="DataCategory" format=3 uid="uid://cc2lgtvob4c2w"]
+
+[ext_resource type="Script" uid="uid://dvagrxk038v3q" path="res://addons/data_system/resources/data_property_def.gd" id="1_b2rnx"]
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="2_do2ta"]
+
+[sub_resource type="Resource" id="Resource_b2rnx"]
+script = ExtResource("1_b2rnx")
+property_name = "description"
+type = 4
+enum_options = PackedStringArray()
+default_value = ""
+
+[sub_resource type="Resource" id="Resource_do2ta"]
+script = ExtResource("1_b2rnx")
+property_name = "max_stack"
+type = 1
+enum_options = PackedStringArray()
+default_value = 1
+
+[sub_resource type="Resource" id="Resource_33xro"]
+script = ExtResource("1_b2rnx")
+property_name = "price"
+type = 1
+enum_options = PackedStringArray()
+default_value = 0
+
+[sub_resource type="Resource" id="Resource_4khop"]
+script = ExtResource("1_b2rnx")
+property_name = "icon"
+type = 9
+enum_options = PackedStringArray()
+resource_type = "Texture2D"
+
+[sub_resource type="Resource" id="Resource_re8k3"]
+script = ExtResource("1_b2rnx")
+property_name = "rarity"
+type = 8
+enum_options = PackedStringArray("common", "rare", "epic", "legendary")
+default_value = "common"
+
+[resource]
+script = ExtResource("2_do2ta")
+category_name = "item"
+description = "모든 아이템 공통 속성."
+color = Color(0.75, 0.75, 0.75, 1)
+properties = Array[ExtResource("1_b2rnx")]([SubResource("Resource_b2rnx"), SubResource("Resource_do2ta"), SubResource("Resource_33xro"), SubResource("Resource_4khop"), SubResource("Resource_re8k3")])

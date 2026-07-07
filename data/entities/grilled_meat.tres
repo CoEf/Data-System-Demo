@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://dujkk5qyeqoo6"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_jbfwg"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_xo7fj"]
+[ext_resource type="Texture2D" uid="uid://3klbmeadvo0y" path="res://game/assets/icons/grilled_meat.svg" id="3_dscln"]
+
+[resource]
+script = ExtResource("2_xo7fj")
+id = &"grilled_meat"
+display_name = "구운 고기"
+values = Dictionary[String, Variant]({
+"buff_amount": 3,
+"buff_duration": 60.0,
+"buff_stat": "strength",
+"description": "모닥불에 구운 고기. 체력 35 회복, 60초간 힘 +3.",
+"heal_amount": 35,
+"icon": ExtResource("3_dscln"),
+"max_stack": 10,
+"price": 60
+})

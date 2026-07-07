@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://dy8stsamnhsbf"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_obevd"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_3o3o3"]
+
+[resource]
+script = ExtResource("2_3o3o3")
+id = &"goblin"
+display_name = "고블린"
+values = Dictionary[String, Variant]({
+"aggro_range": 260.0,
+"attack_cooldown": 1.0,
+"color": Color(0.75, 0.45, 0.3, 1),
+"damage": 10.0,
+"gold_max": 20,
+"gold_min": 8,
+"loot_table": "iron_ore:1:0.5, wood:1:0.5, health_potion:1:0.3",
+"max_health": 45.0,
+"move_speed": 140.0
+})

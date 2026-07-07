@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://dyn5fxb4x7yef"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_rnk0g"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_21pt5"]
+
+[resource]
+script = ExtResource("2_21pt5")
+id = &"stone_golem"
+display_name = "돌 골렘"
+values = Dictionary[String, Variant]({
+"aggro_range": 220.0,
+"ai_type": "tank",
+"attack_cooldown": 1.6,
+"color": Color(0.55, 0.58, 0.62, 1),
+"damage": 18.0,
+"gold_max": 30,
+"gold_min": 15,
+"loot_table": "stone:2:1.0, iron_ore:1:0.6",
+"max_health": 150.0,
+"move_speed": 40.0
+})

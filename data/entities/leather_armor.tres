@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://br0dug0trp4oe"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_c522j"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_a76y0"]
+[ext_resource type="Texture2D" uid="uid://i8x4a42sa51w" path="res://game/assets/icons/leather_armor.svg" id="3_bps4y"]
+
+[resource]
+script = ExtResource("2_a76y0")
+id = &"leather_armor"
+display_name = "가죽 갑옷"
+values = Dictionary[String, Variant]({
+"description": "가벼운 가죽 갑옷.",
+"icon": ExtResource("3_bps4y"),
+"price": 80,
+"rarity": "common",
+"slot": "armor",
+"stat_bonus": "vitality:1, agility:1"
+})

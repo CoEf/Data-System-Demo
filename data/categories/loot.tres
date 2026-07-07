@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="DataCategory" format=3 uid="uid://evdj6owsfmnh"]
+
+[ext_resource type="Script" uid="uid://dvagrxk038v3q" path="res://addons/data_system/resources/data_property_def.gd" id="1_rge4f"]
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="2_oxq8t"]
+
+[sub_resource type="Resource" id="Resource_sqeqo"]
+script = ExtResource("1_rge4f")
+property_name = "loot_table"
+type = 3
+enum_options = PackedStringArray()
+default_value = ""
+
+[sub_resource type="Resource" id="Resource_heero"]
+script = ExtResource("1_rge4f")
+property_name = "gold_min"
+type = 1
+enum_options = PackedStringArray()
+default_value = 0
+
+[sub_resource type="Resource" id="Resource_cbop8"]
+script = ExtResource("1_rge4f")
+property_name = "gold_max"
+type = 1
+enum_options = PackedStringArray()
+default_value = 0
+
+[resource]
+script = ExtResource("2_oxq8t")
+category_name = "loot"
+description = "처치 보상. loot_table 형식: 아이템id:개수:확률, ..."
+color = Color(0.95, 0.8, 0.3, 1)
+properties = Array[ExtResource("1_rge4f")]([SubResource("Resource_sqeqo"), SubResource("Resource_heero"), SubResource("Resource_cbop8")])

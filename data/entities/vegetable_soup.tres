@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://drn8g1ctb21gf"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_7jcqi"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_ivocj"]
+[ext_resource type="Texture2D" uid="uid://bdkdwoogdiwml" path="res://game/assets/icons/vegetable_soup.svg" id="3_yu8hm"]
+
+[resource]
+script = ExtResource("2_ivocj")
+id = &"vegetable_soup"
+display_name = "야채 수프"
+values = Dictionary[String, Variant]({
+"buff_amount": 3,
+"buff_duration": 60.0,
+"buff_stat": "agility",
+"description": "당근과 밀로 끓인 수프. 체력 25 회복, 60초간 민첩 +3.",
+"heal_amount": 25,
+"icon": ExtResource("3_yu8hm"),
+"max_stack": 10,
+"price": 55
+})

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://djbi3yl1f66v3"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_ypocu"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_i4i7r"]
+[ext_resource type="Texture2D" uid="uid://do67qknf5gnpl" path="res://game/assets/icons/campfire.svg" id="3_mkru6"]
+
+[resource]
+script = ExtResource("2_i4i7r")
+id = &"campfire"
+display_name = "모닥불"
+values = Dictionary[String, Variant]({
+"build_cost": "wood:3, stone:1",
+"color": Color(0.95, 0.55, 0.2, 1),
+"icon": ExtResource("3_mkru6"),
+"max_health": 50.0,
+"piece_type": "campfire"
+})

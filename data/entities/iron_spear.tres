@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://q8g1mqgmyywq"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_be3ra"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_0m3wk"]
+[ext_resource type="Texture2D" uid="uid://i461e6pgx7if" path="res://game/assets/icons/iron_spear.svg" id="3_xfr2p"]
+
+[resource]
+script = ExtResource("2_0m3wk")
+id = &"iron_spear"
+display_name = "철창"
+values = Dictionary[String, Variant]({
+"cooldown": 0.5,
+"damage": 14.0,
+"description": "리치가 긴 찌르기 무기.",
+"icon": ExtResource("3_xfr2p"),
+"price": 180,
+"weapon_type": "spear"
+})

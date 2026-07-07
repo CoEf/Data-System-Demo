@@ -1,0 +1,58 @@
+[gd_resource type="Resource" script_class="DataCategory" format=3 uid="uid://cguxhivnkxwru"]
+
+[ext_resource type="Script" uid="uid://dvagrxk038v3q" path="res://addons/data_system/resources/data_property_def.gd" id="1_nusw6"]
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="2_d8n3i"]
+
+[sub_resource type="Resource" id="Resource_1f11v"]
+script = ExtResource("1_nusw6")
+property_name = "node_type"
+type = 8
+enum_options = PackedStringArray("grass", "tree", "rock", "crate")
+default_value = "grass"
+
+[sub_resource type="Resource" id="Resource_84qcj"]
+script = ExtResource("1_nusw6")
+property_name = "required_tool"
+type = 8
+enum_options = PackedStringArray("none", "sword", "axe", "hammer")
+default_value = "none"
+
+[sub_resource type="Resource" id="Resource_io4gv"]
+script = ExtResource("1_nusw6")
+property_name = "required_tier"
+type = 1
+enum_options = PackedStringArray()
+default_value = 0
+
+[sub_resource type="Resource" id="Resource_088at"]
+script = ExtResource("1_nusw6")
+property_name = "max_health"
+enum_options = PackedStringArray()
+default_value = 10.0
+
+[sub_resource type="Resource" id="Resource_nih2u"]
+script = ExtResource("1_nusw6")
+property_name = "loot_table"
+type = 3
+enum_options = PackedStringArray()
+default_value = ""
+
+[sub_resource type="Resource" id="Resource_jd27w"]
+script = ExtResource("1_nusw6")
+property_name = "respawn_time"
+enum_options = PackedStringArray()
+default_value = 45.0
+
+[sub_resource type="Resource" id="Resource_v5rhv"]
+script = ExtResource("1_nusw6")
+property_name = "color"
+type = 7
+enum_options = PackedStringArray()
+default_value = Color(0.45, 0.75, 0.35, 1)
+
+[resource]
+script = ExtResource("2_d8n3i")
+category_name = "harvestable"
+description = "채집/파괴 오브젝트. required_tool 등급이 부족하면 캘 수 없다."
+color = Color(0.45, 0.65, 0.35, 1)
+properties = Array[ExtResource("1_nusw6")]([SubResource("Resource_1f11v"), SubResource("Resource_84qcj"), SubResource("Resource_io4gv"), SubResource("Resource_088at"), SubResource("Resource_nih2u"), SubResource("Resource_jd27w"), SubResource("Resource_v5rhv")])

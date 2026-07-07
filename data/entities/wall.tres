@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://crk6k6geybi3"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_34g1q"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_gmx30"]
+[ext_resource type="Texture2D" uid="uid://b1iwlexq72hm6" path="res://game/assets/icons/wall.svg" id="3_udq2f"]
+
+[resource]
+script = ExtResource("2_gmx30")
+id = &"wall"
+display_name = "나무 벽"
+values = Dictionary[String, Variant]({
+"build_cost": "wood:2",
+"color": Color(0.62, 0.45, 0.28, 1),
+"icon": ExtResource("3_udq2f"),
+"max_health": 150.0,
+"piece_type": "wall"
+})

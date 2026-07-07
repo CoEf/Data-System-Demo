@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://b6k7do6oi8pu4"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_fme5w"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_j6ykx"]
+[ext_resource type="Texture2D" uid="uid://cixxn61qr2oio" path="res://game/assets/icons/war_hammer.svg" id="3_543am"]
+
+[resource]
+script = ExtResource("2_j6ykx")
+id = &"war_hammer"
+display_name = "전쟁 망치"
+values = Dictionary[String, Variant]({
+"cooldown": 1.1,
+"damage": 30.0,
+"description": "느리지만 넓게 휘두르고 적을 밀쳐낸다.",
+"icon": ExtResource("3_543am"),
+"knockback": 320.0,
+"price": 400,
+"rarity": "rare",
+"weapon_type": "hammer"
+})

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://147htii86xwe"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_r84x8"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_5ic12"]
+[ext_resource type="Texture2D" uid="uid://bb0yl88sw3gdg" path="res://game/assets/icons/pistol.svg" id="3_5mvbr"]
+
+[resource]
+script = ExtResource("2_5ic12")
+id = &"pistol"
+display_name = "권총"
+values = Dictionary[String, Variant]({
+"cooldown": 0.25,
+"damage": 7.0,
+"description": "빠르게 쏠 수 있는 소형 총.",
+"icon": ExtResource("3_5mvbr"),
+"price": 200,
+"projectile_speed": 900.0,
+"rarity": "common",
+"weapon_type": "gun"
+})

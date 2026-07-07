@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://qxb1c2m857s1"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_rn6he"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_df3ib"]
+
+[resource]
+script = ExtResource("2_df3ib")
+id = &"quest_gun_collector"
+display_name = "총기 수집가"
+values = Dictionary[String, Variant]({
+"description": "촌장은 은근히 총기를 모은다. 권총 한 정을 구해다 주면 사례하겠다고 한다.",
+"objectives": "collect pistol 1",
+"reward_gold": 100
+})

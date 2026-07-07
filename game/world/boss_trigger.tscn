@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://game/world/boss_trigger.gd" id="1_trigger"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_zone"]
+radius = 230.0
+
+[node name="BossTrigger" type="Area2D"]
+script = ExtResource("1_trigger")
+
+[node name="Marker" type="Polygon2D" parent="."]
+color = Color(0.6, 0.2, 0.2, 0.4)
+polygon = PackedVector2Array(0, -18, 16, 10, -16, 10)
+
+[node name="WarnLabel" type="Label" parent="."]
+offset_left = -60.0
+offset_top = 14.0
+offset_right = 60.0
+offset_bottom = 32.0
+theme_override_colors/font_color = Color(1, 0.5, 0.45, 0.9)
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+text = "!! 위험 지대 !!"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_zone")

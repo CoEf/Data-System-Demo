@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://cdipt40xk73q3"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_mwrrf"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_b1d0y"]
+
+[resource]
+script = ExtResource("2_b1d0y")
+id = &"recipe_grilled_meat"
+display_name = "구운 고기"
+values = Dictionary[String, Variant]({
+"ingredients": "raw_meat:1",
+"result_item": "grilled_meat",
+"station": "campfire"
+})

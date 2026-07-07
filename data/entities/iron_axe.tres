@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://dntr454jvss6v"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_1cobl"]
+[ext_resource type="Resource" uid="uid://j5vmi45gfnkr" path="res://data/categories/tool.tres" id="2_7dng3"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="3_rnbgv"]
+[ext_resource type="Texture2D" uid="uid://bf275c63s743r" path="res://game/assets/icons/iron_axe.svg" id="4_y3e32"]
+
+[resource]
+script = ExtResource("3_rnbgv")
+id = &"iron_axe"
+display_name = "철 도끼"
+categories = Array[ExtResource("1_1cobl")]([ExtResource("2_7dng3")])
+values = Dictionary[String, Variant]({
+"cooldown": 0.5,
+"damage": 10.0,
+"description": "일반 나무(1등급)를 벨 수 있다.",
+"icon": ExtResource("4_y3e32"),
+"price": 150,
+"tool_tier": 1,
+"tool_type": "axe",
+"weapon_type": "sword"
+})

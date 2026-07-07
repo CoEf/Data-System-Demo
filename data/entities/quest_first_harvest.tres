@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://7rrhm4kqn5n1"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_384tu"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_x50n8"]
+
+[resource]
+script = ExtResource("2_x50n8")
+id = &"quest_first_harvest"
+display_name = "첫 수확"
+values = Dictionary[String, Variant]({
+"description": "촌장이 농사를 권한다. 밭을 만들어 밀 3개를 수확해 가져다주자. (납품 시 회수됨)",
+"objectives": "collect wheat 3",
+"reward_gold": 150,
+"reward_items": "bread:2"
+})

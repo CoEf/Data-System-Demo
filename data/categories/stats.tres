@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="DataCategory" format=3 uid="uid://d06uuelqmcffh"]
+
+[ext_resource type="Script" uid="uid://cukduh3scrwgv" path="res://game/data/logic/stat_logic.gd" id="1_864vv"]
+[ext_resource type="Script" uid="uid://dvagrxk038v3q" path="res://addons/data_system/resources/data_property_def.gd" id="2_5l0d4"]
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="3_loo5g"]
+
+[sub_resource type="Resource" id="Resource_3wach"]
+script = ExtResource("2_5l0d4")
+property_name = "strength"
+enum_options = PackedStringArray()
+default_value = 5.0
+
+[sub_resource type="Resource" id="Resource_gle37"]
+script = ExtResource("2_5l0d4")
+property_name = "vitality"
+enum_options = PackedStringArray()
+default_value = 5.0
+
+[sub_resource type="Resource" id="Resource_cwglk"]
+script = ExtResource("2_5l0d4")
+property_name = "agility"
+enum_options = PackedStringArray()
+default_value = 5.0
+
+[resource]
+script = ExtResource("3_loo5g")
+category_name = "stats"
+description = "캐릭터 기본 스탯. 파생 공식은 stat_logic.gd 가 정의한다."
+color = Color(0.9, 0.5, 0.5, 1)
+properties = Array[ExtResource("2_5l0d4")]([SubResource("Resource_3wach"), SubResource("Resource_gle37"), SubResource("Resource_cwglk")])
+logic_script = ExtResource("1_864vv")

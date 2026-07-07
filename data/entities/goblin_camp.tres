@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://bubfsnbfx4tfi"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_6mrsf"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_wsesg"]
+
+[resource]
+script = ExtResource("2_wsesg")
+id = &"goblin_camp"
+display_name = "고블린 주둔지"
+values = Dictionary[String, Variant]({
+"boss_id": "slime_king",
+"description": "고블린 무리와 그 우두머리가 지키는 상급 던전. 3웨이브 + 보스.",
+"enemies": "goblin:2, archer_goblin:1, slime:2",
+"reward_gold_max": 260,
+"reward_gold_min": 150,
+"reward_loot": "iron_ore:4:1.0, mega_potion:2:0.8, rifle:1:0.15",
+"wave_growth": 0.5,
+"waves": 3
+})

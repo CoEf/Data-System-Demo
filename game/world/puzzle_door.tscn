@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://game/world/puzzle_door.gd" id="1_door"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_door"]
+size = Vector2(16, 72)
+
+[node name="PuzzleDoor" type="StaticBody2D"]
+script = ExtResource("1_door")
+
+[node name="Visual" type="Polygon2D" parent="."]
+color = Color(0.7, 0.55, 0.3, 1)
+polygon = PackedVector2Array(-8, -36, 8, -36, 8, 36, -8, 36)
+
+[node name="Bars" type="Polygon2D" parent="."]
+color = Color(0.5, 0.38, 0.2, 1)
+polygon = PackedVector2Array(-8, -14, 8, -14, 8, -8, -8, -8, -8, 8, 8, 8, 8, 14, -8, 14)
+polygons = [PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 6, 7)]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_door")

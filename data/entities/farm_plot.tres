@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://60m0gwd00b5c"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_b5cyt"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_8mxjv"]
+[ext_resource type="Texture2D" uid="uid://dqap4sobx05gc" path="res://game/assets/icons/farm_plot.svg" id="3_25idj"]
+
+[resource]
+script = ExtResource("2_8mxjv")
+id = &"farm_plot"
+display_name = "밭"
+values = Dictionary[String, Variant]({
+"build_cost": "wood:2",
+"color": Color(0.42, 0.3, 0.2, 1),
+"icon": ExtResource("3_25idj"),
+"max_health": 40.0,
+"piece_type": "farm_plot"
+})

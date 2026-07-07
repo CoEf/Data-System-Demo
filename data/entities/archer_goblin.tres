@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://du7uwtmiw3s6p"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_tl4bj"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_4if7t"]
+
+[resource]
+script = ExtResource("2_4if7t")
+id = &"archer_goblin"
+display_name = "고블린 궁수"
+values = Dictionary[String, Variant]({
+"aggro_range": 320.0,
+"ai_type": "shooter",
+"attack_cooldown": 1.4,
+"color": Color(0.55, 0.6, 0.3, 1),
+"damage": 6.0,
+"gold_max": 14,
+"gold_min": 6,
+"loot_table": "wood:1:0.6, health_potion:1:0.2",
+"max_health": 28.0,
+"move_speed": 110.0,
+"shoot_range": 280.0,
+"shot_speed": 460.0
+})

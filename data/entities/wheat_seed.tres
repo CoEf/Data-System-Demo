@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://drlr5ifgcyagw"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_ecne6"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_m3j78"]
+[ext_resource type="Texture2D" uid="uid://be66qmhcnxkqb" path="res://game/assets/icons/wheat_seed.svg" id="3_c56fj"]
+
+[resource]
+script = ExtResource("2_m3j78")
+id = &"wheat_seed"
+display_name = "밀 씨앗"
+values = Dictionary[String, Variant]({
+"crop_color": Color(0.89, 0.73, 0.31, 1),
+"description": "밭에 심으면 20초 후 밀이 된다.",
+"grow_time": 20.0,
+"harvest_count_max": 3,
+"harvest_count_min": 1,
+"harvest_item": "wheat",
+"icon": ExtResource("3_c56fj"),
+"max_stack": 20,
+"price": 10,
+"seed_return_chance": 0.6
+})

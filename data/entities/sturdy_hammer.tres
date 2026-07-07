@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://cmrmvmbko3jck"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_et6ih"]
+[ext_resource type="Resource" uid="uid://j5vmi45gfnkr" path="res://data/categories/tool.tres" id="2_u6scm"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="3_1mvf3"]
+[ext_resource type="Texture2D" uid="uid://dngfw50ltbq8p" path="res://game/assets/icons/sturdy_hammer.svg" id="4_ne36a"]
+
+[resource]
+script = ExtResource("3_1mvf3")
+id = &"sturdy_hammer"
+display_name = "강철 망치"
+categories = Array[ExtResource("1_et6ih")]([ExtResource("2_u6scm")])
+values = Dictionary[String, Variant]({
+"cooldown": 1.2,
+"damage": 34.0,
+"description": "화강암(2등급)까지 깰 수 있는 묵직한 망치.",
+"icon": ExtResource("4_ne36a"),
+"knockback": 340.0,
+"price": 620,
+"rarity": "rare",
+"tool_tier": 2,
+"tool_type": "hammer",
+"weapon_type": "hammer"
+})

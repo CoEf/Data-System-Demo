@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://h3602qhg7cvl"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_qlvce"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_7arqy"]
+
+[resource]
+script = ExtResource("2_7arqy")
+id = &"recipe_hearty_stew"
+display_name = "든든한 스튜"
+values = Dictionary[String, Variant]({
+"ingredients": "raw_meat:1, carrot:1, wheat:1",
+"result_item": "hearty_stew",
+"station": "campfire"
+})

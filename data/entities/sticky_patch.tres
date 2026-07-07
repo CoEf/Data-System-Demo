@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://dalhswr68ojvd"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_j6msb"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_iy446"]
+
+[resource]
+script = ExtResource("2_iy446")
+id = &"sticky_patch"
+display_name = "끈적이 장판"
+values = Dictionary[String, Variant]({
+"slow_factor": 0.45
+})

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://bs12tf40js68h"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_cqrq3"]
+[ext_resource type="Resource" uid="uid://dnxhtj0dkm2rg" path="res://data/categories/shop.tres" id="2_rfxcu"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="3_sgjin"]
+
+[resource]
+script = ExtResource("3_sgjin")
+id = &"shop_keeper"
+display_name = "상인"
+categories = Array[ExtResource("1_cqrq3")]([ExtResource("2_rfxcu")])
+values = Dictionary[String, Variant]({
+"color": Color(0.7, 0.4, 0.85, 1),
+"greeting": "어서 오게. 좋은 물건 많다네.",
+"liked_items": "iron_ore, power_ring, kings_crown",
+"stock": "iron_sword, flame_sword, pistol, rifle, leather_armor, iron_armor, power_ring, health_potion, mega_potion, wood, stone, iron_ore, wheat_seed, carrot_seed, iron_spear, war_hammer, frost_blade, rocket_launcher, grenade_launcher, laser_rifle, wave_blaster, iron_axe, steel_axe, sturdy_hammer"
+})

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://de2ud5g34fnl2"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_ujqm5"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_2dom1"]
+
+[resource]
+script = ExtResource("2_2dom1")
+id = &"rock"
+display_name = "바위"
+values = Dictionary[String, Variant]({
+"color": Color(0.55, 0.55, 0.58, 1),
+"loot_table": "stone:2:1.0",
+"max_health": 30.0,
+"node_type": "rock",
+"required_tier": 1,
+"required_tool": "hammer",
+"respawn_time": 75.0
+})

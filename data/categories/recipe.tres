@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="DataCategory" format=3 uid="uid://cs5vro2tye3bd"]
+
+[ext_resource type="Script" uid="uid://dvagrxk038v3q" path="res://addons/data_system/resources/data_property_def.gd" id="1_7b8q3"]
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="2_4k6jt"]
+
+[sub_resource type="Resource" id="Resource_d5io7"]
+script = ExtResource("1_7b8q3")
+property_name = "ingredients"
+type = 3
+enum_options = PackedStringArray()
+default_value = ""
+
+[sub_resource type="Resource" id="Resource_epx0l"]
+script = ExtResource("1_7b8q3")
+property_name = "result_item"
+type = 3
+enum_options = PackedStringArray()
+default_value = ""
+
+[sub_resource type="Resource" id="Resource_86p4e"]
+script = ExtResource("1_7b8q3")
+property_name = "result_count"
+type = 1
+enum_options = PackedStringArray()
+default_value = 1
+
+[sub_resource type="Resource" id="Resource_3qip1"]
+script = ExtResource("1_7b8q3")
+property_name = "station"
+type = 8
+enum_options = PackedStringArray("hand", "workbench", "campfire")
+default_value = "hand"
+
+[resource]
+script = ExtResource("2_4k6jt")
+category_name = "recipe"
+description = "제작 레시피. ingredients 형식: 아이템id:개수, ..."
+color = Color(0.35, 0.75, 0.65, 1)
+properties = Array[ExtResource("1_7b8q3")]([SubResource("Resource_d5io7"), SubResource("Resource_epx0l"), SubResource("Resource_86p4e"), SubResource("Resource_3qip1")])

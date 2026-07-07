@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://cr06o0c4lknbt"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_f46wg"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_g8rbo"]
+
+[resource]
+script = ExtResource("2_g8rbo")
+id = &"hero"
+display_name = "주인공"
+values = Dictionary[String, Variant]({
+"agility": 5.0,
+"strength": 5.0,
+"vitality": 5.0
+})

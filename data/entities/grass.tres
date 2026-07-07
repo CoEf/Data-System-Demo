@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://lullk3lnlrss"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_8kxmv"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_8quwj"]
+
+[resource]
+script = ExtResource("2_8quwj")
+id = &"grass"
+display_name = "풀"
+values = Dictionary[String, Variant]({
+"color": Color(0.45, 0.75, 0.35, 1),
+"loot_table": "wheat_seed:1:0.2, carrot_seed:1:0.12",
+"max_health": 1.0,
+"node_type": "grass",
+"required_tier": 1,
+"required_tool": "sword",
+"respawn_time": 30.0
+})

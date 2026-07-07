@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://bhjn3hhegv757"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_dk2ju"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_buw24"]
+
+[resource]
+script = ExtResource("2_buw24")
+id = &"quest_greet_merchant"
+display_name = "상인과 인사"
+values = Dictionary[String, Variant]({
+"description": "촌장이 마을 상인을 소개해 주려 한다. 상인을 찾아가 말을 걸어 보자.",
+"objectives": "talk shop_keeper",
+"reward_gold": 50
+})

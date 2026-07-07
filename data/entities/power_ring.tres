@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://kklviw0o71by"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_45ybb"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_051ep"]
+[ext_resource type="Texture2D" uid="uid://3vdiwc8snqso" path="res://game/assets/icons/power_ring.svg" id="3_skhip"]
+
+[resource]
+script = ExtResource("2_051ep")
+id = &"power_ring"
+display_name = "힘의 반지"
+values = Dictionary[String, Variant]({
+"description": "낀 사람에게 힘이 샘솟는 반지.",
+"icon": ExtResource("3_skhip"),
+"price": 150,
+"rarity": "legendary",
+"slot": "accessory",
+"stat_bonus": "strength:3"
+})

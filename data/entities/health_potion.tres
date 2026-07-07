@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://crym1xl2s7cxn"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_brqv3"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_e6844"]
+[ext_resource type="Texture2D" uid="uid://ckae5s46da6s7" path="res://game/assets/icons/health_potion.svg" id="3_e6844"]
+
+[resource]
+script = ExtResource("2_e6844")
+id = &"health_potion"
+display_name = "빨간 포션"
+values = Dictionary[String, Variant]({
+"description": "체력을 30 회복한다.",
+"heal_amount": 30,
+"icon": ExtResource("3_e6844"),
+"max_stack": 10,
+"price": 50,
+"rarity": "common"
+})

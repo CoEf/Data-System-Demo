@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://t77s1233gc3u"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_yjge5"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_qa2by"]
+[ext_resource type="Texture2D" uid="uid://cwlok3gbmogf0" path="res://game/assets/icons/stone.svg" id="3_xmnob"]
+
+[resource]
+script = ExtResource("2_qa2by")
+id = &"stone"
+display_name = "돌"
+values = Dictionary[String, Variant]({
+"description": "단단한 건축 재료.",
+"icon": ExtResource("3_xmnob"),
+"max_stack": 30,
+"price": 5
+})

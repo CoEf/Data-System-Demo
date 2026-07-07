@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://ba50f2ad86bnt"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_8pi6m"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_t7a6w"]
+
+[resource]
+script = ExtResource("2_t7a6w")
+id = &"slime_den"
+display_name = "슬라임 소굴"
+values = Dictionary[String, Variant]({
+"description": "슬라임이 들끓는 초급 던전. 3웨이브.",
+"enemies": "slime:4",
+"reward_gold_max": 120,
+"reward_gold_min": 60,
+"reward_loot": "slime_gel:4:1.0, health_potion:2:0.8, wheat_seed:2:0.5",
+"wave_growth": 0.4,
+"waves": 3
+})

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://tvh18uo20sdk"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_6iuni"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_jbca3"]
+
+[resource]
+script = ExtResource("2_jbca3")
+id = &"quest_dummy_hunt"
+display_name = "허수아비 소탕"
+values = Dictionary[String, Variant]({
+"description": "훈련장의 허수아비들이 이상하게 늘어났다. 다섯 번 쓰러뜨려 실력을 증명하자.",
+"objectives": "kill dummy 5",
+"prerequisite": "quest_greet_merchant",
+"reward_gold": 150,
+"reward_items": "health_potion:2"
+})

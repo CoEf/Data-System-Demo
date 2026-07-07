@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://cnecgoqw203pg"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_wgta8"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_foo4w"]
+[ext_resource type="Texture2D" uid="uid://dov6k30v7rlaq" path="res://game/assets/icons/iron_sword.svg" id="3_foo4w"]
+
+[resource]
+script = ExtResource("2_foo4w")
+id = &"iron_sword"
+display_name = "철검"
+values = Dictionary[String, Variant]({
+"cooldown": 0.45,
+"damage": 12.0,
+"description": "믿음직한 기본 검.",
+"icon": ExtResource("3_foo4w"),
+"price": 120,
+"rarity": "common",
+"weapon_type": "sword"
+})

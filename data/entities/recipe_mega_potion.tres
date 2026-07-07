@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://ba1fbnn2mxk8c"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_64pa4"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_35k33"]
+
+[resource]
+script = ExtResource("2_35k33")
+id = &"recipe_mega_potion"
+display_name = "메가 포션"
+values = Dictionary[String, Variant]({
+"ingredients": "health_potion:2, slime_gel:1",
+"result_item": "mega_potion"
+})

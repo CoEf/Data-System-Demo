@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://de33ummafowon"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_t43a3"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_www0o"]
+
+[resource]
+script = ExtResource("2_www0o")
+id = &"quest_slime_cull"
+display_name = "슬라임 청소"
+values = Dictionary[String, Variant]({
+"description": "마을 동쪽에 슬라임이 들끓는다. 세 마리만 정리해 주게.",
+"objectives": "kill slime 3",
+"reward_gold": 120,
+"reward_items": "health_potion:1"
+})

@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="DataCategory" format=3 uid="uid://d22txl7r47xqf"]
+
+[ext_resource type="Script" uid="uid://c32far61tedyu" path="res://game/data/logic/quest_logic.gd" id="1_71pda"]
+[ext_resource type="Script" uid="uid://dvagrxk038v3q" path="res://addons/data_system/resources/data_property_def.gd" id="2_b5lr2"]
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="3_6acpg"]
+
+[sub_resource type="Resource" id="Resource_71pda"]
+script = ExtResource("2_b5lr2")
+property_name = "description"
+type = 4
+enum_options = PackedStringArray()
+default_value = ""
+
+[sub_resource type="Resource" id="Resource_b5lr2"]
+script = ExtResource("2_b5lr2")
+property_name = "objectives"
+type = 4
+enum_options = PackedStringArray()
+default_value = ""
+
+[sub_resource type="Resource" id="Resource_6acpg"]
+script = ExtResource("2_b5lr2")
+property_name = "giver"
+type = 3
+enum_options = PackedStringArray()
+default_value = "elder"
+
+[sub_resource type="Resource" id="Resource_x03x8"]
+script = ExtResource("2_b5lr2")
+property_name = "prerequisite"
+type = 3
+enum_options = PackedStringArray()
+default_value = ""
+
+[resource]
+script = ExtResource("3_6acpg")
+category_name = "quest"
+description = "퀘스트 정의. 목표 정의. 한 줄에 하나:
+kill <대상id> <수> / collect <아이템id> <수> / talk <npc_id>"
+color = Color(0.9, 0.7, 0.3, 1)
+properties = Array[ExtResource("2_b5lr2")]([SubResource("Resource_71pda"), SubResource("Resource_b5lr2"), SubResource("Resource_6acpg"), SubResource("Resource_x03x8")])
+logic_script = ExtResource("1_71pda")

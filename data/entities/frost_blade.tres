@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://cbcrme5slh4mf"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_hhgqs"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_7ru1g"]
+[ext_resource type="Texture2D" uid="uid://45a2ndgap2j1" path="res://game/assets/icons/frost_blade.svg" id="3_lxl3e"]
+
+[resource]
+script = ExtResource("2_7ru1g")
+id = &"frost_blade"
+display_name = "서리검"
+values = Dictionary[String, Variant]({
+"cooldown": 0.55,
+"damage": 16.0,
+"description": "베인 적을 얼려 느려지게 한다.",
+"effect_duration": 2.5,
+"effect_power": 0.5,
+"effect_type": "freeze",
+"icon": ExtResource("3_lxl3e"),
+"price": 380,
+"rarity": "epic",
+"weapon_type": "sword"
+})

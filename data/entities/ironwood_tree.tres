@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://cfdox4scf0quw"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_frsnt"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_wadin"]
+
+[resource]
+script = ExtResource("2_wadin")
+id = &"ironwood_tree"
+display_name = "철목"
+values = Dictionary[String, Variant]({
+"color": Color(0.32, 0.4, 0.38, 1),
+"loot_table": "wood:4:1.0, iron_ore:1:0.35",
+"max_health": 60.0,
+"node_type": "tree",
+"required_tier": 2,
+"required_tool": "axe",
+"respawn_time": 90.0
+})

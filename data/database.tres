@@ -1,0 +1,227 @@
+[gd_resource type="Resource" script_class="DataDatabase" format=3 uid="uid://m77j4nketieh"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_76mw0"]
+[ext_resource type="Resource" uid="uid://cc2lgtvob4c2w" path="res://data/categories/item.tres" id="2_6m1f7"]
+[ext_resource type="Resource" uid="uid://dj7xubw0x4jpk" path="res://data/categories/equipment.tres" id="2_6nn0x"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_h7q3s"]
+[ext_resource type="Script" uid="uid://c1crhub4uganv" path="res://addons/data_system/resources/data_group.gd" id="3_d7bfm"]
+[ext_resource type="Resource" uid="uid://cyl3413ydjb8w" path="res://data/categories/consumable.tres" id="3_vaycf"]
+[ext_resource type="Script" uid="uid://47i4otlrv2ak" path="res://addons/data_system/resources/data_database.gd" id="4_mbbi2"]
+[ext_resource type="Resource" uid="uid://cx57oni8j4j48" path="res://data/categories/weapon.tres" id="4_o0s0a"]
+[ext_resource type="Resource" uid="uid://d22txl7r47xqf" path="res://data/categories/quest.tres" id="6_7wyql"]
+[ext_resource type="Resource" uid="uid://uv0mu2vq5rtj" path="res://data/categories/quest_reward.tres" id="7_fjbf3"]
+[ext_resource type="Resource" uid="uid://dit6hnqb8pch4" path="res://data/categories/npc.tres" id="8_db3vo"]
+[ext_resource type="Resource" uid="uid://cnecgoqw203pg" path="res://data/entities/iron_sword.tres" id="8_o0s0a"]
+[ext_resource type="Resource" uid="uid://b3i3gpic41ppu" path="res://data/entities/flame_sword.tres" id="9_usrag"]
+[ext_resource type="Resource" uid="uid://dnxhtj0dkm2rg" path="res://data/categories/shop.tres" id="9_yw4y8"]
+[ext_resource type="Resource" uid="uid://dnnh6rnaji8jn" path="res://data/categories/enemy.tres" id="10_2lryq"]
+[ext_resource type="Resource" uid="uid://147htii86xwe" path="res://data/entities/pistol.tres" id="10_usrag"]
+[ext_resource type="Resource" uid="uid://ccc6p0d7nt104" path="res://data/entities/rifle.tres" id="11_j7j7p"]
+[ext_resource type="Resource" uid="uid://crym1xl2s7cxn" path="res://data/entities/health_potion.tres" id="11_m0r33"]
+[ext_resource type="Resource" uid="uid://evdj6owsfmnh" path="res://data/categories/loot.tres" id="11_rwnlj"]
+[ext_resource type="Resource" uid="uid://d06uuelqmcffh" path="res://data/categories/stats.tres" id="12_j4pbv"]
+[ext_resource type="Resource" uid="uid://br0dug0trp4oe" path="res://data/entities/leather_armor.tres" id="12_m0r33"]
+[ext_resource type="Resource" uid="uid://ctwe50u3vxct8" path="res://data/entities/iron_armor.tres" id="13_jbyuo"]
+[ext_resource type="Resource" uid="uid://cs5vro2tye3bd" path="res://data/categories/recipe.tres" id="13_vgd3e"]
+[ext_resource type="Resource" uid="uid://kklviw0o71by" path="res://data/entities/power_ring.tres" id="14_7wyql"]
+[ext_resource type="Resource" uid="uid://c12b8bf3dpy0j" path="res://data/categories/buildable.tres" id="14_guthb"]
+[ext_resource type="Resource" uid="uid://bfi3m3p1ikur5" path="res://data/categories/crop.tres" id="15_xot4g"]
+[ext_resource type="Resource" uid="uid://chj72e0dqvuge" path="res://data/entities/mega_potion.tres" id="16_fjbf3"]
+[ext_resource type="Resource" uid="uid://de8ih2ej8cdnv" path="res://data/categories/dungeon.tres" id="16_th002"]
+[ext_resource type="Resource" uid="uid://j5vmi45gfnkr" path="res://data/categories/tool.tres" id="17_obqpc"]
+[ext_resource type="Resource" uid="uid://cguxhivnkxwru" path="res://data/categories/harvestable.tres" id="18_622kg"]
+[ext_resource type="Resource" uid="uid://bhjn3hhegv757" path="res://data/entities/quest_greet_merchant.tres" id="19_d07rs"]
+[ext_resource type="Resource" uid="uid://mbh78mgl4i27" path="res://data/categories/trap.tres" id="19_rshy3"]
+[ext_resource type="Resource" uid="uid://q8g1mqgmyywq" path="res://data/entities/iron_spear.tres" id="20_nmqxd"]
+[ext_resource type="Resource" uid="uid://tvh18uo20sdk" path="res://data/entities/quest_dummy_hunt.tres" id="20_wyi50"]
+[ext_resource type="Resource" uid="uid://b6k7do6oi8pu4" path="res://data/entities/war_hammer.tres" id="21_gb5ym"]
+[ext_resource type="Resource" uid="uid://bqoq0krawydm6" path="res://data/entities/quest_supply_run.tres" id="21_rtqsx"]
+[ext_resource type="Resource" uid="uid://cbcrme5slh4mf" path="res://data/entities/frost_blade.tres" id="22_1bjyq"]
+[ext_resource type="Resource" uid="uid://qxb1c2m857s1" path="res://data/entities/quest_gun_collector.tres" id="22_yemnk"]
+[ext_resource type="Resource" uid="uid://b30smf3nfkm33" path="res://data/entities/rocket_launcher.tres" id="25_gv2do"]
+[ext_resource type="Resource" uid="uid://cx5871osbedvu" path="res://data/entities/strength_potion.tres" id="26_sbkaq"]
+[ext_resource type="Resource" uid="uid://btwuycilxbq7i" path="res://data/entities/grenade_launcher.tres" id="26_th002"]
+[ext_resource type="Resource" uid="uid://bs12tf40js68h" path="res://data/entities/shop_keeper.tres" id="27_74pqj"]
+[ext_resource type="Resource" uid="uid://bsyj5d2fuxxps" path="res://data/entities/wood.tres" id="27_njb58"]
+[ext_resource type="Resource" uid="uid://dntr454jvss6v" path="res://data/entities/iron_axe.tres" id="27_p7v87"]
+[ext_resource type="Resource" uid="uid://c12h6t85b7jgp" path="res://data/entities/laser_rifle.tres" id="27_vcs2g"]
+[ext_resource type="Resource" uid="uid://t77s1233gc3u" path="res://data/entities/stone.tres" id="28_52sho"]
+[ext_resource type="Resource" uid="uid://dcyyplheb3dpr" path="res://data/entities/wave_blaster.tres" id="28_270p8"]
+[ext_resource type="Resource" uid="uid://b0r6lfgn2q7qq" path="res://data/entities/carrot.tres" id="28_au72n"]
+[ext_resource type="Resource" uid="uid://cdih3o2qhmmo5" path="res://data/entities/steel_axe.tres" id="28_ervro"]
+[ext_resource type="Resource" uid="uid://beptuvxod0hvg" path="res://data/entities/elder.tres" id="28_pdiob"]
+[ext_resource type="Resource" uid="uid://hobqcr6o0qnd" path="res://data/entities/bread.tres" id="29_8a21e"]
+[ext_resource type="Resource" uid="uid://cmrmvmbko3jck" path="res://data/entities/sturdy_hammer.tres" id="29_fhwxp"]
+[ext_resource type="Resource" uid="uid://wnxiijq45kim" path="res://data/entities/iron_ore.tres" id="29_niqsp"]
+[ext_resource type="Resource" uid="uid://bsr7abr05g37m" path="res://data/entities/slime.tres" id="29_wlxta"]
+[ext_resource type="Resource" uid="uid://dy8stsamnhsbf" path="res://data/entities/goblin.tres" id="30_8wrib"]
+[ext_resource type="Resource" uid="uid://uqid8d5i6soa" path="res://data/entities/slime_gel.tres" id="30_o15gx"]
+[ext_resource type="Resource" uid="uid://de33ummafowon" path="res://data/entities/quest_slime_cull.tres" id="31_yw4y8"]
+[ext_resource type="Resource" uid="uid://co6aiwluoi0uu" path="res://data/entities/wheat.tres" id="34_c6vso"]
+[ext_resource type="Resource" uid="uid://drlr5ifgcyagw" path="res://data/entities/wheat_seed.tres" id="35_af8in"]
+[ext_resource type="Resource" uid="uid://odtxu2cnl1r8" path="res://data/entities/carrot_seed.tres" id="36_210lr"]
+[ext_resource type="Resource" uid="uid://dujkk5qyeqoo6" path="res://data/entities/grilled_meat.tres" id="38_ppqrq"]
+[ext_resource type="Resource" uid="uid://drn8g1ctb21gf" path="res://data/entities/vegetable_soup.tres" id="39_18inl"]
+[ext_resource type="Resource" uid="uid://c0e5ur3t7ocby" path="res://data/entities/hearty_stew.tres" id="40_oe12f"]
+[ext_resource type="Resource" uid="uid://cr06o0c4lknbt" path="res://data/entities/hero.tres" id="40_rmpbn"]
+[ext_resource type="Resource" uid="uid://bxus1gvba6yt" path="res://data/entities/recipe_strength_potion.tres" id="41_xot4g"]
+[ext_resource type="Resource" uid="uid://ba1fbnn2mxk8c" path="res://data/entities/recipe_mega_potion.tres" id="42_au72n"]
+[ext_resource type="Resource" uid="uid://cs0n8s5s2trte" path="res://data/entities/recipe_iron_sword.tres" id="43_8a21e"]
+[ext_resource type="Resource" uid="uid://b1v4tbfe4nmw8" path="res://data/entities/recipe_rifle.tres" id="44_c6vso"]
+[ext_resource type="Resource" uid="uid://crk6k6geybi3" path="res://data/entities/wall.tres" id="45_af8in"]
+[ext_resource type="Resource" uid="uid://dd0v5bs8qnphr" path="res://data/entities/raw_meat.tres" id="46_7lryl"]
+[ext_resource type="Resource" uid="uid://b4mt5ak3517ef" path="res://data/entities/chest.tres" id="46_210lr"]
+[ext_resource type="Resource" uid="uid://7rrhm4kqn5n1" path="res://data/entities/quest_first_harvest.tres" id="46_b57ot"]
+[ext_resource type="Resource" uid="uid://bn8qj7o8clw6o" path="res://data/entities/workbench.tres" id="47_b57ot"]
+[ext_resource type="Resource" uid="uid://bre37w3whhoid" path="res://data/entities/recipe_bread.tres" id="52_nmqxd"]
+[ext_resource type="Resource" uid="uid://du7uwtmiw3s6p" path="res://data/entities/archer_goblin.tres" id="53_bqqo2"]
+[ext_resource type="Resource" uid="uid://2fnqnod1g23m" path="res://data/entities/boar.tres" id="54_768ud"]
+[ext_resource type="Resource" uid="uid://lsf52kukw3cf" path="res://data/entities/bomber_slime.tres" id="55_gba07"]
+[ext_resource type="Resource" uid="uid://6c1e073oncmu" path="res://data/entities/quest_den_cleanup.tres" id="55_vcs2g"]
+[ext_resource type="Resource" uid="uid://60m0gwd00b5c" path="res://data/entities/farm_plot.tres" id="56_gb5ym"]
+[ext_resource type="Resource" uid="uid://bkaiyr5pvrn8j" path="res://data/entities/giant_slime.tres" id="56_tcjxc"]
+[ext_resource type="Resource" uid="uid://dyn5fxb4x7yef" path="res://data/entities/stone_golem.tres" id="57_wde4p"]
+[ext_resource type="Resource" uid="uid://ba50f2ad86bnt" path="res://data/entities/slime_den.tres" id="66_270p8"]
+[ext_resource type="Resource" uid="uid://bubfsnbfx4tfi" path="res://data/entities/goblin_camp.tres" id="67_8557g"]
+[ext_resource type="Resource" uid="uid://cdipt40xk73q3" path="res://data/entities/recipe_grilled_meat.tres" id="71_b8qmp"]
+[ext_resource type="Resource" uid="uid://xif8udlngkl8" path="res://data/entities/recipe_vegetable_soup.tres" id="72_63fc0"]
+[ext_resource type="Resource" uid="uid://h3602qhg7cvl" path="res://data/entities/recipe_hearty_stew.tres" id="73_ek7g1"]
+[ext_resource type="Resource" uid="uid://djbi3yl1f66v3" path="res://data/entities/campfire.tres" id="78_oorie"]
+[ext_resource type="Resource" uid="uid://lullk3lnlrss" path="res://data/entities/grass.tres" id="87_wupng"]
+[ext_resource type="Resource" uid="uid://dtasw1eaa25u0" path="res://data/entities/oak_tree.tres" id="88_qlxvt"]
+[ext_resource type="Resource" uid="uid://cfdox4scf0quw" path="res://data/entities/ironwood_tree.tres" id="89_5kt04"]
+[ext_resource type="Resource" uid="uid://de2ud5g34fnl2" path="res://data/entities/rock.tres" id="90_vvjga"]
+[ext_resource type="Resource" uid="uid://p4cghm3akuj2" path="res://data/entities/granite.tres" id="91_4x38v"]
+[ext_resource type="Resource" uid="uid://c3l3uq5wu37a2" path="res://data/entities/crate.tres" id="92_efdec"]
+[ext_resource type="Resource" uid="uid://ctuh1e4i5snvx" path="res://data/entities/spike_trap.tres" id="93_g12sx"]
+[ext_resource type="Resource" uid="uid://dalhswr68ojvd" path="res://data/entities/sticky_patch.tres" id="94_bc10s"]
+[ext_resource type="Resource" uid="uid://bqle4bluurfi0" path="res://data/entities/trapped_chest.tres" id="95_v6djo"]
+
+[sub_resource type="Resource" id="Resource_6m1f7"]
+script = ExtResource("3_d7bfm")
+group_name = "Sword"
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("8_o0s0a"), ExtResource("9_usrag"), ExtResource("20_nmqxd"), ExtResource("21_gb5ym"), ExtResource("22_1bjyq"), ExtResource("27_p7v87"), ExtResource("28_ervro"), ExtResource("29_fhwxp")])
+
+[sub_resource type="Resource" id="Resource_o0s0a"]
+script = ExtResource("3_d7bfm")
+group_name = "Gun"
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("10_usrag"), ExtResource("11_j7j7p"), ExtResource("25_gv2do"), ExtResource("26_th002"), ExtResource("27_vcs2g"), ExtResource("28_270p8")])
+
+[sub_resource type="Resource" id="Resource_usrag"]
+script = ExtResource("3_d7bfm")
+group_name = "Weapon"
+categories = Array[ExtResource("1_76mw0")]([ExtResource("4_o0s0a")])
+groups = Array[ExtResource("3_d7bfm")]([SubResource("Resource_6m1f7"), SubResource("Resource_o0s0a")])
+
+[sub_resource type="Resource" id="Resource_j7j7p"]
+script = ExtResource("3_d7bfm")
+group_name = "Armor"
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("12_m0r33"), ExtResource("13_jbyuo")])
+
+[sub_resource type="Resource" id="Resource_m0r33"]
+script = ExtResource("3_d7bfm")
+group_name = "Accessory"
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("14_7wyql")])
+
+[sub_resource type="Resource" id="Resource_jbyuo"]
+script = ExtResource("3_d7bfm")
+group_name = "Equip"
+categories = Array[ExtResource("1_76mw0")]([ExtResource("2_6nn0x")])
+groups = Array[ExtResource("3_d7bfm")]([SubResource("Resource_usrag"), SubResource("Resource_j7j7p"), SubResource("Resource_m0r33")])
+
+[sub_resource type="Resource" id="Resource_7wyql"]
+script = ExtResource("3_d7bfm")
+group_name = "Consumable"
+categories = Array[ExtResource("1_76mw0")]([ExtResource("3_vaycf")])
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("11_m0r33"), ExtResource("16_fjbf3"), ExtResource("26_sbkaq"), ExtResource("38_ppqrq"), ExtResource("39_18inl"), ExtResource("40_oe12f"), ExtResource("28_au72n"), ExtResource("29_8a21e")])
+
+[sub_resource type="Resource" id="Resource_nmqxd"]
+script = ExtResource("3_d7bfm")
+group_name = "Material"
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("27_njb58"), ExtResource("28_52sho"), ExtResource("29_niqsp"), ExtResource("30_o15gx"), ExtResource("46_7lryl"), ExtResource("34_c6vso")])
+
+[sub_resource type="Resource" id="Resource_18inl"]
+script = ExtResource("3_d7bfm")
+group_name = "Seed"
+categories = Array[ExtResource("1_76mw0")]([ExtResource("15_xot4g")])
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("35_af8in"), ExtResource("36_210lr")])
+
+[sub_resource type="Resource" id="Resource_fjbf3"]
+script = ExtResource("3_d7bfm")
+group_name = "Item"
+categories = Array[ExtResource("1_76mw0")]([ExtResource("2_6m1f7")])
+groups = Array[ExtResource("3_d7bfm")]([SubResource("Resource_jbyuo"), SubResource("Resource_7wyql"), SubResource("Resource_nmqxd"), SubResource("Resource_18inl")])
+
+[sub_resource type="Resource" id="Resource_nairi"]
+script = ExtResource("3_d7bfm")
+group_name = "NPC"
+categories = Array[ExtResource("1_76mw0")]([ExtResource("8_db3vo")])
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("27_74pqj"), ExtResource("28_pdiob")])
+
+[sub_resource type="Resource" id="Resource_vkj3x"]
+script = ExtResource("3_d7bfm")
+group_name = "Enemy"
+categories = Array[ExtResource("1_76mw0")]([ExtResource("10_2lryq"), ExtResource("11_rwnlj")])
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("29_wlxta"), ExtResource("30_8wrib"), ExtResource("53_bqqo2"), ExtResource("54_768ud"), ExtResource("55_gba07"), ExtResource("56_tcjxc"), ExtResource("57_wde4p")])
+
+[sub_resource type="Resource" id="Resource_2lryq"]
+script = ExtResource("3_d7bfm")
+group_name = "Main"
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("19_d07rs"), ExtResource("20_wyi50"), ExtResource("21_rtqsx")])
+
+[sub_resource type="Resource" id="Resource_rwnlj"]
+script = ExtResource("3_d7bfm")
+group_name = "Side"
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("22_yemnk"), ExtResource("31_yw4y8"), ExtResource("55_vcs2g"), ExtResource("46_b57ot")])
+
+[sub_resource type="Resource" id="Resource_74pqj"]
+script = ExtResource("3_d7bfm")
+group_name = "Quest"
+categories = Array[ExtResource("1_76mw0")]([ExtResource("6_7wyql"), ExtResource("7_fjbf3")])
+groups = Array[ExtResource("3_d7bfm")]([SubResource("Resource_2lryq"), SubResource("Resource_rwnlj")])
+
+[sub_resource type="Resource" id="Resource_gb5ym"]
+script = ExtResource("3_d7bfm")
+group_name = "Character"
+categories = Array[ExtResource("1_76mw0")]([ExtResource("12_j4pbv")])
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("40_rmpbn")])
+
+[sub_resource type="Resource" id="Resource_1bjyq"]
+script = ExtResource("3_d7bfm")
+group_name = "Recipe"
+categories = Array[ExtResource("1_76mw0")]([ExtResource("13_vgd3e")])
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("41_xot4g"), ExtResource("42_au72n"), ExtResource("43_8a21e"), ExtResource("44_c6vso"), ExtResource("71_b8qmp"), ExtResource("72_63fc0"), ExtResource("73_ek7g1"), ExtResource("52_nmqxd")])
+
+[sub_resource type="Resource" id="Resource_gv2do"]
+script = ExtResource("3_d7bfm")
+group_name = "Building"
+categories = Array[ExtResource("1_76mw0")]([ExtResource("14_guthb")])
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("45_af8in"), ExtResource("46_210lr"), ExtResource("47_b57ot"), ExtResource("78_oorie"), ExtResource("56_gb5ym")])
+
+[sub_resource type="Resource" id="Resource_ppqrq"]
+script = ExtResource("3_d7bfm")
+group_name = "Dungeon"
+categories = Array[ExtResource("1_76mw0")]([ExtResource("16_th002")])
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("66_270p8"), ExtResource("67_8557g")])
+
+[sub_resource type="Resource" id="Resource_8pyh4"]
+script = ExtResource("3_d7bfm")
+group_name = "Harvest"
+categories = Array[ExtResource("1_76mw0")]([ExtResource("18_622kg")])
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("87_wupng"), ExtResource("88_qlxvt"), ExtResource("89_5kt04"), ExtResource("90_vvjga"), ExtResource("91_4x38v"), ExtResource("92_efdec")])
+
+[sub_resource type="Resource" id="Resource_6ejrc"]
+script = ExtResource("3_d7bfm")
+group_name = "Trap"
+categories = Array[ExtResource("1_76mw0")]([ExtResource("19_rshy3")])
+entities = Array[ExtResource("2_h7q3s")]([ExtResource("93_g12sx"), ExtResource("94_bc10s"), ExtResource("95_v6djo")])
+
+[sub_resource type="Resource" id="Resource_d07rs"]
+script = ExtResource("3_d7bfm")
+group_name = "Root"
+groups = Array[ExtResource("3_d7bfm")]([SubResource("Resource_fjbf3"), SubResource("Resource_nairi"), SubResource("Resource_vkj3x"), SubResource("Resource_74pqj"), SubResource("Resource_gb5ym"), SubResource("Resource_1bjyq"), SubResource("Resource_gv2do"), SubResource("Resource_ppqrq"), SubResource("Resource_8pyh4"), SubResource("Resource_6ejrc")])
+
+[resource]
+script = ExtResource("4_mbbi2")
+root = SubResource("Resource_d07rs")
+categories = Array[ExtResource("1_76mw0")]([ExtResource("2_6m1f7"), ExtResource("2_6nn0x"), ExtResource("4_o0s0a"), ExtResource("3_vaycf"), ExtResource("8_db3vo"), ExtResource("9_yw4y8"), ExtResource("10_2lryq"), ExtResource("11_rwnlj"), ExtResource("6_7wyql"), ExtResource("7_fjbf3"), ExtResource("12_j4pbv"), ExtResource("13_vgd3e"), ExtResource("14_guthb"), ExtResource("16_th002"), ExtResource("15_xot4g"), ExtResource("17_obqpc"), ExtResource("18_622kg"), ExtResource("19_rshy3")])

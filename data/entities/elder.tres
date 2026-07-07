@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://beptuvxod0hvg"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_ci5fj"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_elb4g"]
+
+[resource]
+script = ExtResource("2_elb4g")
+id = &"elder"
+display_name = "촌장"
+values = Dictionary[String, Variant]({
+"color": Color(0.35, 0.7, 0.5, 1),
+"greeting": "마을에 온 것을 환영하네.",
+"liked_items": "bread, vegetable_soup, hearty_stew"
+})

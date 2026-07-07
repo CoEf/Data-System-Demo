@@ -1,0 +1,81 @@
+[gd_resource type="Resource" script_class="DataCategory" format=3 uid="uid://dnnh6rnaji8jn"]
+
+[ext_resource type="Script" uid="uid://dvagrxk038v3q" path="res://addons/data_system/resources/data_property_def.gd" id="1_lttv1"]
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="2_q4rjq"]
+
+[sub_resource type="Resource" id="Resource_nvvi1"]
+script = ExtResource("1_lttv1")
+property_name = "max_health"
+enum_options = PackedStringArray()
+default_value = 30.0
+
+[sub_resource type="Resource" id="Resource_hrw7d"]
+script = ExtResource("1_lttv1")
+property_name = "move_speed"
+enum_options = PackedStringArray()
+default_value = 100.0
+
+[sub_resource type="Resource" id="Resource_76kfb"]
+script = ExtResource("1_lttv1")
+property_name = "damage"
+enum_options = PackedStringArray()
+default_value = 5.0
+
+[sub_resource type="Resource" id="Resource_dd2mh"]
+script = ExtResource("1_lttv1")
+property_name = "attack_cooldown"
+enum_options = PackedStringArray()
+default_value = 1.0
+
+[sub_resource type="Resource" id="Resource_6mrfd"]
+script = ExtResource("1_lttv1")
+property_name = "aggro_range"
+enum_options = PackedStringArray()
+default_value = 220.0
+
+[sub_resource type="Resource" id="Resource_kw4r7"]
+script = ExtResource("1_lttv1")
+property_name = "color"
+type = 7
+enum_options = PackedStringArray()
+default_value = Color(0.7, 0.3, 0.3, 1)
+
+[sub_resource type="Resource" id="Resource_lttv1"]
+script = ExtResource("1_lttv1")
+property_name = "ai_type"
+type = 8
+enum_options = PackedStringArray("chaser", "shooter", "dasher", "exploder", "splitter", "tank")
+default_value = "chaser"
+
+[sub_resource type="Resource" id="Resource_q4rjq"]
+script = ExtResource("1_lttv1")
+property_name = "shot_speed"
+enum_options = PackedStringArray()
+default_value = 420.0
+
+[sub_resource type="Resource" id="Resource_o4tsh"]
+script = ExtResource("1_lttv1")
+property_name = "shoot_range"
+enum_options = PackedStringArray()
+default_value = 260.0
+
+[sub_resource type="Resource" id="Resource_dsurm"]
+script = ExtResource("1_lttv1")
+property_name = "split_id"
+type = 3
+enum_options = PackedStringArray()
+default_value = ""
+
+[sub_resource type="Resource" id="Resource_3i1xq"]
+script = ExtResource("1_lttv1")
+property_name = "split_count"
+type = 1
+enum_options = PackedStringArray()
+default_value = 2
+
+[resource]
+script = ExtResource("2_q4rjq")
+category_name = "enemy"
+description = "적 스탯. kill 퀘스트 목표는 적 엔티티 id 를 참조한다."
+color = Color(0.85, 0.35, 0.35, 1)
+properties = Array[ExtResource("1_lttv1")]([SubResource("Resource_nvvi1"), SubResource("Resource_hrw7d"), SubResource("Resource_76kfb"), SubResource("Resource_dd2mh"), SubResource("Resource_6mrfd"), SubResource("Resource_kw4r7"), SubResource("Resource_lttv1"), SubResource("Resource_q4rjq"), SubResource("Resource_o4tsh"), SubResource("Resource_dsurm"), SubResource("Resource_3i1xq")])

@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://game/world/dungeon_portal.gd" id="1_portal"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_range"]
+radius = 70.0
+
+[node name="DungeonPortal" type="Area2D"]
+script = ExtResource("1_portal")
+
+[node name="Visual" type="Polygon2D" parent="."]
+color = Color(0.55, 0.3, 0.85, 0.85)
+polygon = PackedVector2Array(0, -26, 18, 0, 0, 26, -18, 0)
+
+[node name="Inner" type="Polygon2D" parent="."]
+color = Color(0.8, 0.6, 1, 0.9)
+polygon = PackedVector2Array(0, -13, 9, 0, 0, 13, -9, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_range")
+
+[node name="Prompt" type="Label" parent="."]
+offset_left = -70.0
+offset_top = -52.0
+offset_right = 70.0
+offset_bottom = -34.0
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://ctwe50u3vxct8"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_f8lfv"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_c14om"]
+[ext_resource type="Texture2D" uid="uid://bsupes7h7ffoq" path="res://game/assets/icons/iron_armor.svg" id="3_61xks"]
+
+[resource]
+script = ExtResource("2_c14om")
+id = &"iron_armor"
+display_name = "철 갑옷"
+values = Dictionary[String, Variant]({
+"description": "묵직한 철제 갑옷.",
+"icon": ExtResource("3_61xks"),
+"price": 220,
+"rarity": "rare",
+"slot": "armor",
+"stat_bonus": "vitality:3"
+})

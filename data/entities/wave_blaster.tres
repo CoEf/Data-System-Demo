@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://dcyyplheb3dpr"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_oq5lo"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_8vgmr"]
+[ext_resource type="Texture2D" uid="uid://d1jar7uwsd2l4" path="res://game/assets/icons/wave_blaster.svg" id="3_g03ft"]
+
+[resource]
+script = ExtResource("2_8vgmr")
+id = &"wave_blaster"
+display_name = "파동 블래스터"
+values = Dictionary[String, Variant]({
+"cooldown": 0.22,
+"damage": 9.0,
+"description": "물결치는 궤적의 냉기탄을 빠르게 쏜다.",
+"effect_duration": 1.5,
+"effect_power": 0.35,
+"effect_type": "freeze",
+"icon": ExtResource("3_g03ft"),
+"price": 480,
+"projectile_speed": 700.0,
+"rarity": "rare",
+"wave_amplitude": 40.0,
+"wave_frequency": 4.0,
+"weapon_type": "wave"
+})

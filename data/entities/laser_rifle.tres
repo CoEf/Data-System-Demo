@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://c12h6t85b7jgp"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_nfjco"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_qku0e"]
+[ext_resource type="Texture2D" uid="uid://cwcq02d70uiy7" path="res://game/assets/icons/laser_rifle.svg" id="3_f6qkj"]
+
+[resource]
+script = ExtResource("2_qku0e")
+id = &"laser_rifle"
+display_name = "레이저 소총"
+values = Dictionary[String, Variant]({
+"cooldown": 0.35,
+"damage": 14.0,
+"description": "사선 위의 모든 적을 관통하는 즉발 빔.",
+"icon": ExtResource("3_f6qkj"),
+"price": 650,
+"range": 620.0,
+"rarity": "legendary",
+"weapon_type": "laser"
+})

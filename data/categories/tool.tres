@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="DataCategory" format=3 uid="uid://j5vmi45gfnkr"]
+
+[ext_resource type="Script" uid="uid://dvagrxk038v3q" path="res://addons/data_system/resources/data_property_def.gd" id="1_nf47h"]
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="2_03rgu"]
+
+[sub_resource type="Resource" id="Resource_mfb6g"]
+script = ExtResource("1_nf47h")
+property_name = "tool_type"
+type = 8
+enum_options = PackedStringArray("axe", "hammer")
+default_value = "axe"
+
+[sub_resource type="Resource" id="Resource_jdpim"]
+script = ExtResource("1_nf47h")
+property_name = "tool_tier"
+type = 1
+enum_options = PackedStringArray()
+default_value = 1
+
+[resource]
+script = ExtResource("2_03rgu")
+category_name = "tool"
+description = "채집 도구 능력. 검/망치 무기는 자동으로 1등급 취급된다."
+color = Color(0.65, 0.6, 0.5, 1)
+properties = Array[ExtResource("1_nf47h")]([SubResource("Resource_mfb6g"), SubResource("Resource_jdpim")])

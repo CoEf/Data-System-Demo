@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://bn8qj7o8clw6o"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_h27i4"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_hr2m3"]
+[ext_resource type="Texture2D" uid="uid://bi3jdbgck67f1" path="res://game/assets/icons/workbench.svg" id="3_qsjvc"]
+
+[resource]
+script = ExtResource("2_hr2m3")
+id = &"workbench"
+display_name = "작업대"
+values = Dictionary[String, Variant]({
+"build_cost": "wood:6, stone:2",
+"color": Color(0.65, 0.5, 0.32, 1),
+"icon": ExtResource("3_qsjvc"),
+"max_health": 100.0,
+"piece_type": "workbench"
+})

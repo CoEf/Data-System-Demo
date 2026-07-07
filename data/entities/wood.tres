@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://bsyj5d2fuxxps"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_3jwij"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_se6y3"]
+[ext_resource type="Texture2D" uid="uid://dn2jtr36nsqk0" path="res://game/assets/icons/wood.svg" id="3_aag2p"]
+
+[resource]
+script = ExtResource("2_se6y3")
+id = &"wood"
+display_name = "나무"
+values = Dictionary[String, Variant]({
+"description": "기본 건축 재료.",
+"icon": ExtResource("3_aag2p"),
+"max_stack": 30,
+"price": 5
+})

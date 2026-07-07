@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://bre37w3whhoid"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_v4kto"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_1qlxg"]
+
+[resource]
+script = ExtResource("2_1qlxg")
+id = &"recipe_bread"
+display_name = "빵"
+values = Dictionary[String, Variant]({
+"ingredients": "wheat:3",
+"result_item": "bread"
+})

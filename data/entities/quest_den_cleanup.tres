@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://6c1e073oncmu"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_acvtc"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_klvjm"]
+
+[resource]
+script = ExtResource("2_klvjm")
+id = &"quest_den_cleanup"
+display_name = "소굴 청소"
+values = Dictionary[String, Variant]({
+"description": "마을 북쪽에 슬라임 소굴이 생겼다. 안으로 들어가 끝까지 정리하자.",
+"objectives": "clear slime_den",
+"reward_gold": 200,
+"reward_items": "health_potion:2"
+})

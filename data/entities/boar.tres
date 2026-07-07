@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://2fnqnod1g23m"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_61cgb"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_h44kl"]
+
+[resource]
+script = ExtResource("2_h44kl")
+id = &"boar"
+display_name = "멧돼지"
+values = Dictionary[String, Variant]({
+"aggro_range": 280.0,
+"ai_type": "dasher",
+"attack_cooldown": 1.5,
+"color": Color(0.5, 0.38, 0.3, 1),
+"damage": 14.0,
+"gold_max": 10,
+"gold_min": 4,
+"loot_table": "raw_meat:1:0.9, raw_meat:1:0.35",
+"max_health": 55.0,
+"move_speed": 95.0
+})

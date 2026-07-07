@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="DataCategory" format=3 uid="uid://mbh78mgl4i27"]
+
+[ext_resource type="Script" uid="uid://dvagrxk038v3q" path="res://addons/data_system/resources/data_property_def.gd" id="1_2ipqx"]
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="2_5oetc"]
+
+[sub_resource type="Resource" id="Resource_w3q6f"]
+script = ExtResource("1_2ipqx")
+property_name = "damage"
+enum_options = PackedStringArray()
+default_value = 12.0
+
+[sub_resource type="Resource" id="Resource_j74gj"]
+script = ExtResource("1_2ipqx")
+property_name = "interval"
+enum_options = PackedStringArray()
+default_value = 2.4
+
+[sub_resource type="Resource" id="Resource_adr1j"]
+script = ExtResource("1_2ipqx")
+property_name = "active_time"
+enum_options = PackedStringArray()
+default_value = 0.9
+
+[sub_resource type="Resource" id="Resource_6ajgq"]
+script = ExtResource("1_2ipqx")
+property_name = "slow_factor"
+enum_options = PackedStringArray()
+default_value = 0.45
+
+[sub_resource type="Resource" id="Resource_0xwmq"]
+script = ExtResource("1_2ipqx")
+property_name = "spawn_id"
+type = 3
+enum_options = PackedStringArray()
+default_value = ""
+
+[sub_resource type="Resource" id="Resource_qrb4k"]
+script = ExtResource("1_2ipqx")
+property_name = "spawn_count"
+type = 1
+enum_options = PackedStringArray()
+default_value = 2
+
+[sub_resource type="Resource" id="Resource_xxdp3"]
+script = ExtResource("1_2ipqx")
+property_name = "loot_table"
+type = 3
+enum_options = PackedStringArray()
+default_value = ""
+
+[resource]
+script = ExtResource("2_5oetc")
+category_name = "trap"
+description = "함정 수치. 가시(damage/interval/active_time), 장판(slow_factor), 상자(spawn/loot)."
+color = Color(0.75, 0.3, 0.3, 1)
+properties = Array[ExtResource("1_2ipqx")]([SubResource("Resource_w3q6f"), SubResource("Resource_j74gj"), SubResource("Resource_adr1j"), SubResource("Resource_6ajgq"), SubResource("Resource_0xwmq"), SubResource("Resource_qrb4k"), SubResource("Resource_xxdp3")])

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://btwuycilxbq7i"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_nxlxc"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_b6pm6"]
+[ext_resource type="Texture2D" uid="uid://cfnvra22hxq5x" path="res://game/assets/icons/grenade_launcher.svg" id="3_j34ae"]
+
+[resource]
+script = ExtResource("2_b6pm6")
+id = &"grenade_launcher"
+display_name = "유탄발사기"
+values = Dictionary[String, Variant]({
+"aoe_radius": 90.0,
+"cooldown": 1.2,
+"damage": 26.0,
+"description": "폭발하며 범위 피해와 화상을 남기는 유탄.",
+"effect_duration": 3.0,
+"effect_power": 4.0,
+"effect_type": "burn",
+"icon": ExtResource("3_j34ae"),
+"price": 560,
+"projectile_speed": 600.0,
+"range": 380.0,
+"rarity": "epic",
+"weapon_type": "grenade"
+})

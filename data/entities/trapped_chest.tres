@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://bqle4bluurfi0"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_3voad"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_n7yel"]
+
+[resource]
+script = ExtResource("2_n7yel")
+id = &"trapped_chest"
+display_name = "수상한 상자"
+values = Dictionary[String, Variant]({
+"loot_table": "mega_potion:1:1.0, iron_ore:2:0.7",
+"spawn_count": 2,
+"spawn_id": "bomber_slime"
+})

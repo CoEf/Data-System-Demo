@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Force | Select-Object Name, Mode; try { \\(Get-Command godot -ErrorAction Stop\\).Source } catch { \"godot-not-in-path\" })"
+    ]
+  }
+}

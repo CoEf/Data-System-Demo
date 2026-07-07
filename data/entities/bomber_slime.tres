@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://lsf52kukw3cf"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_3w2f8"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_ibdnt"]
+
+[resource]
+script = ExtResource("2_ibdnt")
+id = &"bomber_slime"
+display_name = "폭탄 슬라임"
+values = Dictionary[String, Variant]({
+"aggro_range": 300.0,
+"ai_type": "exploder",
+"attack_cooldown": 1.0,
+"color": Color(0.85, 0.5, 0.25, 1),
+"damage": 20.0,
+"gold_max": 12,
+"gold_min": 5,
+"loot_table": "slime_gel:2:0.8",
+"max_health": 15.0,
+"move_speed": 150.0
+})

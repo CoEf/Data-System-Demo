@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://c0e5ur3t7ocby"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_qvbyg"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_vswy0"]
+[ext_resource type="Texture2D" uid="uid://e4hgtknekfh0" path="res://game/assets/icons/hearty_stew.svg" id="3_yv8uy"]
+
+[resource]
+script = ExtResource("2_vswy0")
+id = &"hearty_stew"
+display_name = "든든한 스튜"
+values = Dictionary[String, Variant]({
+"buff_amount": 4,
+"buff_duration": 90.0,
+"buff_stat": "vitality",
+"description": "고기와 야채가 듬뿍. 체력 60 회복, 90초간 활력 +4.",
+"heal_amount": 60,
+"icon": ExtResource("3_yv8uy"),
+"max_stack": 5,
+"price": 120,
+"rarity": "rare"
+})

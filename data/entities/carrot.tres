@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://b0r6lfgn2q7qq"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_5fnql"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_17ixa"]
+[ext_resource type="Texture2D" uid="uid://b7jj4180jm62l" path="res://game/assets/icons/carrot.svg" id="3_f25r6"]
+
+[resource]
+script = ExtResource("2_17ixa")
+id = &"carrot"
+display_name = "당근"
+values = Dictionary[String, Variant]({
+"description": "아삭한 당근. 체력을 10 회복한다.",
+"heal_amount": 10,
+"icon": ExtResource("3_f25r6"),
+"max_stack": 10,
+"price": 18
+})

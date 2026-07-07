@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://b30smf3nfkm33"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_a7551"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_4haqc"]
+[ext_resource type="Texture2D" uid="uid://lknqvwq2k0d7" path="res://game/assets/icons/rocket_launcher.svg" id="3_amu3c"]
+
+[resource]
+script = ExtResource("2_4haqc")
+id = &"rocket_launcher"
+display_name = "유도 로켓"
+values = Dictionary[String, Variant]({
+"cooldown": 1.0,
+"damage": 20.0,
+"description": "가장 가까운 적을 스스로 쫓아가는 로켓.",
+"homing_turn_rate": 5.0,
+"icon": ExtResource("3_amu3c"),
+"price": 520,
+"projectile_speed": 500.0,
+"rarity": "epic",
+"weapon_type": "homing"
+})

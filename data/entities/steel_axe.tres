@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://cdih3o2qhmmo5"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_uybrp"]
+[ext_resource type="Resource" uid="uid://j5vmi45gfnkr" path="res://data/categories/tool.tres" id="2_w7anj"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="3_gscd3"]
+[ext_resource type="Texture2D" uid="uid://c0r1bedjb6w82" path="res://game/assets/icons/steel_axe.svg" id="4_0wp8s"]
+
+[resource]
+script = ExtResource("3_gscd3")
+id = &"steel_axe"
+display_name = "강철 도끼"
+categories = Array[ExtResource("1_uybrp")]([ExtResource("2_w7anj")])
+values = Dictionary[String, Variant]({
+"cooldown": 0.55,
+"damage": 16.0,
+"description": "단단한 철목(2등급)까지 벨 수 있다.",
+"icon": ExtResource("4_0wp8s"),
+"price": 420,
+"rarity": "rare",
+"tool_tier": 2,
+"tool_type": "axe",
+"weapon_type": "sword"
+})

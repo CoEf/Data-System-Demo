@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://ccc6p0d7nt104"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_4fwgo"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_1x4fj"]
+[ext_resource type="Texture2D" uid="uid://bcperiqwpo182" path="res://game/assets/icons/rifle.svg" id="3_qo8ux"]
+
+[resource]
+script = ExtResource("2_1x4fj")
+id = &"rifle"
+display_name = "소총"
+values = Dictionary[String, Variant]({
+"cooldown": 0.8,
+"damage": 18.0,
+"description": "강력하지만 느린 장총.",
+"icon": ExtResource("3_qo8ux"),
+"price": 450,
+"projectile_speed": 1400.0,
+"rarity": "rare",
+"weapon_type": "gun"
+})

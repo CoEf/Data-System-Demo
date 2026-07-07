@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="DataCategory" format=3 uid="uid://dit6hnqb8pch4"]
+
+[ext_resource type="Script" uid="uid://dvagrxk038v3q" path="res://addons/data_system/resources/data_property_def.gd" id="1_lu5uh"]
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="2_n2m7v"]
+
+[sub_resource type="Resource" id="Resource_73beg"]
+script = ExtResource("1_lu5uh")
+property_name = "greeting"
+type = 4
+enum_options = PackedStringArray()
+default_value = ""
+
+[sub_resource type="Resource" id="Resource_iix61"]
+script = ExtResource("1_lu5uh")
+property_name = "color"
+type = 7
+enum_options = PackedStringArray()
+default_value = Color(0.6, 0.7, 0.9, 1)
+
+[sub_resource type="Resource" id="Resource_lu5uh"]
+script = ExtResource("1_lu5uh")
+property_name = "liked_items"
+type = 3
+enum_options = PackedStringArray()
+default_value = ""
+
+[resource]
+script = ExtResource("2_n2m7v")
+category_name = "npc"
+description = "NPC 정의. 퀘스트의 giver 는 NPC 엔티티 id 를 참조한다."
+color = Color(0.5, 0.8, 0.9, 1)
+properties = Array[ExtResource("1_lu5uh")]([SubResource("Resource_73beg"), SubResource("Resource_iix61"), SubResource("Resource_lu5uh")])

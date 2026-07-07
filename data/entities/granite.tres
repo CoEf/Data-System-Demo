@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://p4cghm3akuj2"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_kolwt"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_146rn"]
+
+[resource]
+script = ExtResource("2_146rn")
+id = &"granite"
+display_name = "화강암"
+values = Dictionary[String, Variant]({
+"color": Color(0.68, 0.66, 0.7, 1),
+"loot_table": "stone:3:1.0, iron_ore:1:0.6",
+"max_health": 60.0,
+"node_type": "rock",
+"required_tier": 2,
+"required_tool": "hammer",
+"respawn_time": 100.0
+})

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DataEntity" format=3 uid="uid://odtxu2cnl1r8"]
+
+[ext_resource type="Script" uid="uid://bwaxwp7ytnv63" path="res://addons/data_system/resources/data_category.gd" id="1_ccpyf"]
+[ext_resource type="Script" uid="uid://dqj8jpblykflb" path="res://addons/data_system/resources/data_entity.gd" id="2_bej62"]
+[ext_resource type="Texture2D" uid="uid://bhwhwvpb7qssx" path="res://game/assets/icons/carrot_seed.svg" id="3_wajyu"]
+
+[resource]
+script = ExtResource("2_bej62")
+id = &"carrot_seed"
+display_name = "당근 씨앗"
+values = Dictionary[String, Variant]({
+"crop_color": Color(0.91, 0.51, 0.23, 1),
+"description": "밭에 심으면 35초 후 당근이 된다.",
+"grow_time": 35.0,
+"harvest_count_max": 4,
+"harvest_count_min": 2,
+"harvest_item": "carrot",
+"icon": ExtResource("3_wajyu"),
+"max_stack": 20,
+"price": 15,
+"seed_return_chance": 0.5
+})
